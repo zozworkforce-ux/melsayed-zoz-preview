@@ -15,17 +15,17 @@
       note: text('Captured from the live public demo on 5 December 2026. Names and balances are demo data.', 'لقطة من الديمو العام بتاريخ ٥ ديسمبر ٢٠٢٦. الأسماء والأرصدة بيانات تجريبية.')
     },
     {
-      id: 'rawdaty', category: 'products', visual: 'nursery', number: '02', title: text('Rawdaty Cloud', 'روضتي كلاود'),
-      sector: text('EDUCATION & NURSERY SAAS', 'منصة إدارة حضانات'), status: text('LOCAL BUILD', 'نسخة محلية'),
-      summary: text('A connected nursery experience: branded portals, attendance, parent updates, and financial administration.', 'تجربة حضانة مترابطة: هوية مستقلة وحضور وتقارير للأهالي وإدارة مالية.'),
-      description: text('A React and TypeScript nursery platform with tenant-specific experiences for administrators, teachers, and parents. The local build includes nursery showcases and dedicated operational modules.', 'منصة حضانات مبنية بـReact وTypeScript بتجربة مخصصة للإدارة والمعلمين وأولياء الأمور، مع نماذج حضانات ووحدات تشغيل مستقلة.'),
-      challenge: text('Nursery administration spans children, attendance, classes, instalments, and communication with parents — often across disconnected tools.', 'إدارة الحضانة بتجمع ملفات الأطفال والحضور والفصول والأقساط والتواصل مع الأهالي، وغالباً كل جزء في أداة منفصلة.'),
-      solution: text('A multi-tenant interface with nursery identity, role-based modules, QR attendance, daily reporting, and finance workflows.', 'واجهة متعددة الحضانات بهوية مستقلة ووحدات حسب الدور وحضور QR وتقارير يومية وإدارة مالية.'),
-      features: text(['Branded nursery portals', 'QR attendance and class scheduling', 'Parent-facing daily reports', 'Finance and instalment modules'], ['بوابات بهوية كل حضانة', 'حضور QR وجداول فصول', 'تقارير يومية لأولياء الأمور', 'وحدات مالية وأقساط']),
-      tags: ['React', 'TypeScript', 'Multi-tenant', 'ERP'], image: 'assets/companion-20261206t015215z/rawdaty-local.webp', imageLabel: text('Rawdaty Cloud — local build, public landing interface', 'روضتي كلاود — واجهة عامة من النسخة المحلية'),
-      browserLabel: 'rawdaty cloud / local build',
-      gallery: [{ src: 'assets/companion-20261206t015215z/rawdaty-local.webp', caption: text('Platform landing page · local build', 'صفحة المنصة · النسخة المحلية') }],
-      note: text('Screenshot from the existing local build. The older public nursery domain was unavailable during review; no unavailable demo link is presented.', 'الصورة من النسخة المحلية الموجودة. رابط الحضانة القديم غير متاح وقت المراجعة، لذلك لم يُدرج كرابط تجربة.')
+      id: 'sigma', category: 'websites', visual: 'sigma', number: '02', title: text('Sigma Clinical Lab', 'معامل سيجما'),
+      sector: text('HEALTHCARE WEBSITE', 'موقع خدمات طبية'), status: text('LIVE WEBSITE', 'موقع متاح'),
+      summary: text('A clear digital front door for laboratory services, branch discovery, test information, and patient enquiries.', 'واجهة رقمية لخدمات المعمل والفروع ومعلومات التحاليل واستفسارات المرضى.'),
+      description: text('A bilingual laboratory website that brings test discovery, service information, branch navigation, and patient access into a single, responsive experience.', 'موقع معامل بلغتين بيجمع البحث في التحاليل ومعلومات الخدمات والفروع والوصول لخدمات المرضى في تجربة متجاوبة.'),
+      challenge: text('Patients need a straightforward way to find laboratory services and reach the right channel, especially on a phone.', 'المريض محتاج يوصل للخدمة والمعلومة وطريقة التواصل المناسبة بسهولة، خصوصاً من الموبايل.'),
+      solution: text('A structured service website with Arabic and English navigation, a searchable directory, home-visit information, and direct enquiry paths.', 'موقع خدمات منظم بتصفح عربي وإنجليزي ودليل قابل للبحث ومعلومات الزيارات المنزلية وطرق تواصل مباشرة.'),
+      features: text(['Arabic and English content', 'Test directory and service pages', 'Branch and home-visit navigation', 'Responsive public interface'], ['محتوى عربي وإنجليزي', 'دليل تحاليل وصفحات خدمات', 'تصفح الفروع والزيارات المنزلية', 'واجهة عامة متجاوبة']),
+      tags: ['PHP', 'JavaScript', 'Bilingual', 'Responsive'], image: 'assets/companion-20261206t015215z/sigma-live.webp', imageLabel: text('Sigma Clinical Lab — public homepage', 'معامل سيجما — الصفحة العامة'),
+      browserLabel: 'sigmaclinicallab.com', url: 'https://sigmaclinicallab.com/', linkLabel: text('Visit website ↗', 'افتح الموقع ↗'),
+      gallery: [{ src: 'assets/companion-20261206t015215z/sigma-live.webp', caption: text('Public laboratory website · homepage', 'الموقع العام للمعامل · الرئيسية') }],
+      note: text('Public homepage captured on 5 December 2026. No patient records are included.', 'لقطة للصفحة العامة بتاريخ ٥ ديسمبر ٢٠٢٦، من غير أي سجلات مرضى.')
     },
     {
       id: 'aeterna', category: 'products', visual: 'legal', number: '03', title: text('Aeterna ERP', 'Aeterna لإدارة الأعمال والمشاريع'),
@@ -54,17 +54,17 @@
       note: text('Screens from inside the live Shehab CSO system. The figures are from August–September 2026, not a live feed. Employee names are blurred; Mohamed Elsayed is the system owner.', 'لقطات من داخل نظام Shehab CSO الشغّال. الأرقام من أغسطس–سبتمبر ٢٠٢٦ وليست بيانات حية. أسماء الموظفين مغبشة، ومحمد السيد صاحب النظام.')
     },
     {
-      id: 'sigma', category: 'websites', visual: 'sigma', number: '05', title: text('Sigma Clinical Lab', 'معامل سيجما'),
-      sector: text('HEALTHCARE WEBSITE', 'موقع خدمات طبية'), status: text('LIVE WEBSITE', 'موقع متاح'),
-      summary: text('A clear digital front door for laboratory services, branch discovery, test information, and patient enquiries.', 'واجهة رقمية لخدمات المعمل والفروع ومعلومات التحاليل واستفسارات المرضى.'),
-      description: text('A bilingual laboratory website that brings test discovery, service information, branch navigation, and patient access into a single, responsive experience.', 'موقع معامل بلغتين بيجمع البحث في التحاليل ومعلومات الخدمات والفروع والوصول لخدمات المرضى في تجربة متجاوبة.'),
-      challenge: text('Patients need a straightforward way to find laboratory services and reach the right channel, especially on a phone.', 'المريض محتاج يوصل للخدمة والمعلومة وطريقة التواصل المناسبة بسهولة، خصوصاً من الموبايل.'),
-      solution: text('A structured service website with Arabic and English navigation, a searchable directory, home-visit information, and direct enquiry paths.', 'موقع خدمات منظم بتصفح عربي وإنجليزي ودليل قابل للبحث ومعلومات الزيارات المنزلية وطرق تواصل مباشرة.'),
-      features: text(['Arabic and English content', 'Test directory and service pages', 'Branch and home-visit navigation', 'Responsive public interface'], ['محتوى عربي وإنجليزي', 'دليل تحاليل وصفحات خدمات', 'تصفح الفروع والزيارات المنزلية', 'واجهة عامة متجاوبة']),
-      tags: ['PHP', 'JavaScript', 'Bilingual', 'Responsive'], image: 'assets/companion-20261206t015215z/sigma-live.webp', imageLabel: text('Sigma Clinical Lab — public homepage', 'معامل سيجما — الصفحة العامة'),
-      browserLabel: 'sigmaclinicallab.com', url: 'https://sigmaclinicallab.com/', linkLabel: text('Visit website ↗', 'افتح الموقع ↗'),
-      gallery: [{ src: 'assets/companion-20261206t015215z/sigma-live.webp', caption: text('Public laboratory website · homepage', 'الموقع العام للمعامل · الرئيسية') }],
-      note: text('Public homepage captured on 5 December 2026. No patient records are included.', 'لقطة للصفحة العامة بتاريخ ٥ ديسمبر ٢٠٢٦، من غير أي سجلات مرضى.')
+      id: 'rawdaty', category: 'products', visual: 'nursery', number: '05', title: text('Rawdaty Cloud', 'روضتي كلاود'),
+      sector: text('EDUCATION & NURSERY SAAS', 'منصة إدارة حضانات'), status: text('LOCAL BUILD', 'نسخة محلية'),
+      summary: text('A connected nursery experience: branded portals, attendance, parent updates, and financial administration.', 'تجربة حضانة مترابطة: هوية مستقلة وحضور وتقارير للأهالي وإدارة مالية.'),
+      description: text('A React and TypeScript nursery platform with tenant-specific experiences for administrators, teachers, and parents. The local build includes nursery showcases and dedicated operational modules.', 'منصة حضانات مبنية بـReact وTypeScript بتجربة مخصصة للإدارة والمعلمين وأولياء الأمور، مع نماذج حضانات ووحدات تشغيل مستقلة.'),
+      challenge: text('Nursery administration spans children, attendance, classes, instalments, and communication with parents — often across disconnected tools.', 'إدارة الحضانة بتجمع ملفات الأطفال والحضور والفصول والأقساط والتواصل مع الأهالي، وغالباً كل جزء في أداة منفصلة.'),
+      solution: text('A multi-tenant interface with nursery identity, role-based modules, QR attendance, daily reporting, and finance workflows.', 'واجهة متعددة الحضانات بهوية مستقلة ووحدات حسب الدور وحضور QR وتقارير يومية وإدارة مالية.'),
+      features: text(['Branded nursery portals', 'QR attendance and class scheduling', 'Parent-facing daily reports', 'Finance and instalment modules'], ['بوابات بهوية كل حضانة', 'حضور QR وجداول فصول', 'تقارير يومية لأولياء الأمور', 'وحدات مالية وأقساط']),
+      tags: ['React', 'TypeScript', 'Multi-tenant', 'ERP'], image: 'assets/companion-20261206t015215z/rawdaty-local.webp', imageLabel: text('Rawdaty Cloud — local build, public landing interface', 'روضتي كلاود — واجهة عامة من النسخة المحلية'),
+      browserLabel: 'rawdaty cloud / local build',
+      gallery: [{ src: 'assets/companion-20261206t015215z/rawdaty-local.webp', caption: text('Platform landing page · local build', 'صفحة المنصة · النسخة المحلية') }],
+      note: text('Screenshot from the existing local build. The older public nursery domain was unavailable during review; no unavailable demo link is presented.', 'الصورة من النسخة المحلية الموجودة. رابط الحضانة القديم غير متاح وقت المراجعة، لذلك لم يُدرج كرابط تجربة.')
     },
     {
       id: 'wfm', category: 'automation', visual: 'wfm', number: '06', title: text('Enterprise WFM Toolkit', 'أدوات تخطيط القوى العاملة'),
