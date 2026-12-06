@@ -127,7 +127,7 @@
   let introFollowTimer = null;
 
   /* Character motion & scene state */
-  const RUN = { src: 'zoz-run-11.webp?v=20261208b', frames: 11, fw: 132, fh: 262, stride: 61.6, cycle: 0.458, idle: 8 };
+  const RUN = { src: 'zoz-run-11.webp?v=20261208c', frames: 11, fw: 132, fh: 262, stride: 61.6, cycle: 0.458, idle: 8 };
   const runSpeed = RUN.stride / RUN.cycle;
   const sheet = new Image();
   sheet.decoding = 'async';
@@ -229,7 +229,7 @@
   function getAudioUrl(line) {
     if (!line || line.audioReady !== true) return null;
     const lang = VOICE_CONFIG.allowEnglishAudio ? (root.lang === 'ar' ? 'ar' : 'en') : 'ar';
-    return 'assets/companion-20261206t015215z/' + line.id + '-' + lang + '.' + audioType;
+    return 'assets/companion-20261206t015215z/' + line.id + '-' + lang + '.' + audioType + '?v=20261208c';
   }
 
   function updateUnmutePill() {
@@ -242,7 +242,9 @@
   function disarmAutoplayUnlock() {
     if (!unlockArmed) return;
     unlockArmed = false;
-    document.removeEventListener('pointerdown', onFirstGesture, true);
+    document.removeEventListener('click', onFirstGesture, true);
+    document.removeEventListener('touchend', onFirstGesture, true);
+    document.removeEventListener('mouseup', onFirstGesture, true);
     document.removeEventListener('keydown', onFirstGesture, true);
   }
 
@@ -258,16 +260,16 @@
       }
     }
     const idToPlay = pendingVoiceId;
-    disarmAutoplayUnlock();
-    autoplayBlocked = false;
-    updateUnmutePill();
+    /* Keep listeners armed until play() resolves inside user activation */
     tryPlayAudio(idToPlay, true);
   }
 
   function armAutoplayUnlock() {
     if (unlockArmed) return;
     unlockArmed = true;
-    document.addEventListener('pointerdown', onFirstGesture, { capture: true, passive: true });
+    document.addEventListener('click', onFirstGesture, { capture: true, passive: true });
+    document.addEventListener('touchend', onFirstGesture, { capture: true, passive: true });
+    document.addEventListener('mouseup', onFirstGesture, { capture: true, passive: true });
     document.addEventListener('keydown', onFirstGesture, { capture: true, passive: true });
   }
 
@@ -290,7 +292,9 @@
       audio.pause();
       audio.currentTime = 0;
     } catch (e) {}
-    audio.src = url;
+    if (!audio.src || !audio.src.endsWith(url)) {
+      audio.src = url;
+    }
     audio.playbackRate = clamp(Number(VOICE_CONFIG.playbackRate) || 1.16, 0.8, 1.8);
     if ('preservesPitch' in audio) audio.preservesPitch = true;
     const p = audio.play();
@@ -309,14 +313,20 @@
         world.classList.remove('is-talking');
         if (!active || !voice) return;
         const name = err && err.name;
-        if (!isUserGesture && (name === 'NotAllowedError' || name === 'AbortError' || !name)) {
+        if (name === 'NotAllowedError' || name === 'AbortError' || !name) {
           autoplayBlocked = true;
           pendingVoiceId = lineId;
           updateUnmutePill();
           armAutoplayUnlock();
+        } else if (!isUserGesture) {
+          autoplayBlocked = false;
         }
       });
     } else {
+      autoplayBlocked = false;
+      pendingVoiceId = null;
+      disarmAutoplayUnlock();
+      updateUnmutePill();
       world.classList.add('is-talking');
     }
     return true;
@@ -803,7 +813,7 @@
   async function ensurePuppet() {
     if (puppet) return puppet;
     if (!puppetLoading) {
-      puppetLoading = import('./assets/companion-20261206t015215z/puppet.js?v=20261208b')
+      puppetLoading = import('./assets/companion-20261206t015215z/puppet.js?v=20261208c')
         .then((mod) => mod.createPuppet(canvas))
         .then((rig) => {
           puppet = rig;
@@ -1649,6 +1659,15 @@
   };
 
   labels();
+  if (voice && lines.hello?.audioReady) {
+    const helloUrl = getAudioUrl(lines.hello);
+    if (helloUrl) {
+      audio.src = helloUrl;
+      try {
+        audio.load();
+      } catch (e) {}
+    }
+  }
   /* Always start immediately with greeting role on load for desktop & mobile */
   open(VOICE_CONFIG.autoplayDefault !== false, false);
 })();

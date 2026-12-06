@@ -16,10 +16,10 @@ window.COMPANION_LINES = [
     id: 'hello',
     scene: 'hero_arrive',
     pose: 'hello',
-    /* Disabled until re-recorded saying "محمد السيد" in a faster youthful Egyptian tone */
-    audioReady: false,
-    ar: 'يا هلا! أنا محمد السيد، هلفّك في الشغل الحقيقي على السريع!',
-    en: "Hey! I'm Mohamed Elsayed — let me give you a quick tour of the real work!"
+    /* Clean edited greeting ("أهلاً! هلفّك في الشغل كله.") without "زوز" */
+    audioReady: true,
+    ar: 'أهلاً! هلفّك في الشغل كله.',
+    en: 'Welcome! Let me walk you through the real work.'
   },
   {
     id: 'intro_quip',
