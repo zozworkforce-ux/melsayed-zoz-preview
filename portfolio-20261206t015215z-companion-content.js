@@ -15,20 +15,7 @@
       note: text('Captured from the live public demo on 5 December 2026. Names and balances are demo data.', 'لقطة من الديمو العام بتاريخ ٥ ديسمبر ٢٠٢٦. الأسماء والأرصدة بيانات تجريبية.')
     },
     {
-      id: 'sigma', category: 'websites', visual: 'sigma', number: '02', title: text('Sigma Clinical Lab', 'معامل سيجما'),
-      sector: text('HEALTHCARE WEBSITE', 'موقع خدمات طبية'), status: text('LIVE WEBSITE', 'موقع متاح'),
-      summary: text('A clear digital front door for laboratory services, branch discovery, test information, and patient enquiries.', 'واجهة رقمية لخدمات المعمل والفروع ومعلومات التحاليل واستفسارات المرضى.'),
-      description: text('A bilingual laboratory website that brings test discovery, service information, branch navigation, and patient access into a single, responsive experience.', 'موقع معامل بلغتين بيجمع البحث في التحاليل ومعلومات الخدمات والفروع والوصول لخدمات المرضى في تجربة متجاوبة.'),
-      challenge: text('Patients need a straightforward way to find laboratory services and reach the right channel, especially on a phone.', 'المريض محتاج يوصل للخدمة والمعلومة وطريقة التواصل المناسبة بسهولة، خصوصاً من الموبايل.'),
-      solution: text('A structured service website with Arabic and English navigation, a searchable directory, home-visit information, and direct enquiry paths.', 'موقع خدمات منظم بتصفح عربي وإنجليزي ودليل قابل للبحث ومعلومات الزيارات المنزلية وطرق تواصل مباشرة.'),
-      features: text(['Arabic and English content', 'Test directory and service pages', 'Branch and home-visit navigation', 'Responsive public interface'], ['محتوى عربي وإنجليزي', 'دليل تحاليل وصفحات خدمات', 'تصفح الفروع والزيارات المنزلية', 'واجهة عامة متجاوبة']),
-      tags: ['PHP', 'JavaScript', 'Bilingual', 'Responsive'], image: 'assets/companion-20261206t015215z/sigma-live.webp', imageLabel: text('Sigma Clinical Lab — public homepage', 'معامل سيجما — الصفحة العامة'),
-      browserLabel: 'sigmaclinicallab.com', url: 'https://sigmaclinicallab.com/', linkLabel: text('Visit website ↗', 'افتح الموقع ↗'),
-      gallery: [{ src: 'assets/companion-20261206t015215z/sigma-live.webp', caption: text('Public laboratory website · homepage', 'الموقع العام للمعامل · الرئيسية') }],
-      note: text('Public homepage captured on 5 December 2026. No patient records are included.', 'لقطة للصفحة العامة بتاريخ ٥ ديسمبر ٢٠٢٦، من غير أي سجلات مرضى.')
-    },
-    {
-      id: 'rawdaty', category: 'products', visual: 'nursery', number: '03', title: text('Rawdaty Cloud', 'روضتي كلاود'),
+      id: 'rawdaty', category: 'products', visual: 'nursery', number: '02', title: text('Rawdaty Cloud', 'روضتي كلاود'),
       sector: text('EDUCATION & NURSERY SAAS', 'منصة إدارة حضانات'), status: text('LOCAL BUILD', 'نسخة محلية'),
       summary: text('A connected nursery experience: branded portals, attendance, parent updates, and financial administration.', 'تجربة حضانة مترابطة: هوية مستقلة وحضور وتقارير للأهالي وإدارة مالية.'),
       description: text('A React and TypeScript nursery platform with tenant-specific experiences for administrators, teachers, and parents. The local build includes nursery showcases and dedicated operational modules.', 'منصة حضانات مبنية بـReact وTypeScript بتجربة مخصصة للإدارة والمعلمين وأولياء الأمور، مع نماذج حضانات ووحدات تشغيل مستقلة.'),
@@ -41,40 +28,20 @@
       note: text('Screenshot from the existing local build. The older public nursery domain was unavailable during review; no unavailable demo link is presented.', 'الصورة من النسخة المحلية الموجودة. رابط الحضانة القديم غير متاح وقت المراجعة، لذلك لم يُدرج كرابط تجربة.')
     },
     {
-      id: 'aeterna', category: 'products', visual: 'legal', number: '04', title: text('AEterna Legal ERP', 'AEterna لإدارة المحاماة'),
-      sector: text('LEGAL PRACTICE MANAGEMENT', 'إدارة المكاتب القانونية'), status: text('SOURCE REVIEWED', 'ملفات المشروع موجودة'),
-      summary: text('A legal practice workspace for cases, hearings, documents, finances, and client self-service.', 'مساحة عمل قانونية للقضايا والجلسات والمستندات والمالية وبوابة العملاء.'),
-      description: text('A PHP legal practice system organized around case management and client workflows. The source includes case records, hearing schedules, document handling, Kanban tasks, financial pages, and a client portal.', 'نظام PHP لإدارة الممارسة القانونية حوالين القضايا والعملاء. ملفات المشروع بتشمل القضايا والجلسات والمستندات وKanban وصفحات مالية وبوابة عميل.'),
-      challenge: text('A law office needs to coordinate deadlines, case information, documents, and client communication while keeping access clear.', 'مكتب المحاماة محتاج ينظم المواعيد ومعلومات القضايا والمستندات والتواصل مع العملاء بصلاحيات واضحة.'),
-      solution: text('Dedicated modules for the different parts of the practice, with client-facing access separated from administrative work.', 'وحدات منفصلة لأجزاء المكتب المختلفة، مع فصل وصول العميل عن الشغل الإداري.'),
-      features: text(['Cases, hearings, and client profiles', 'Document and invoice workflows', 'Kanban tasks and compliance pages', 'Dedicated client portal'], ['قضايا وجلسات وملفات عملاء', 'إدارة مستندات وفواتير', 'مهام Kanban وصفحات امتثال', 'بوابة مستقلة للعملاء']),
-      tags: ['PHP', 'ERP', 'Kanban', 'Client portal'], preview: { title: 'AEterna', subtitle: 'LEGAL PRACTICE / CONNECTED', steps: ['Cases', 'Hearings', 'Clients'], mark: '§' },
-      note: text('Capability summary based on local source files. This cover is a typographic project identity, not a screenshot. Client records are not displayed.', 'ملخص إمكانيات من ملفات المشروع المحلية. الغلاف هوية كتابية للمشروع وليس لقطة شاشة، ولا يتضمن سجلات عملاء.')
+      id: 'aeterna', category: 'products', visual: 'legal', number: '03', title: text('Aeterna ERP', 'Aeterna لإدارة الأعمال والمشاريع'),
+      sector: text('ENTERPRISE ERP & CRM', 'نظام ERP متكامل للشركات'), status: text('LIVE SYSTEM', 'نظام شغّال'),
+      summary: text('Integrated ERP for projects, CRM, purchasing, inventory, daily shift check-ins, and live financial liquidity.', 'نظام ERP متكامل لإدارة المشاريع، علاقات العملاء CRM، المشتريات والمخازن، الورديات، والسيولة المالية.'),
+      description: text('A full PHP operations and ERP platform built for Aeterna Kitchen & Dressing. Connects executive KPIs, bank & cash liquidity tracking, customer billing and collections, supplier purchasing, inventory, employee shift attendance, and quick notes in one live dashboard.', 'منصة PHP متكاملة لإدارة التشغيل والمشاريع لشركة Aeterna Kitchen & Dressing. بتربط مؤشرات الأداء، والسيولة بالبنوك والخزن، وفواتير وتحصيلات العملاء، والموردين والمخازن، وحضور الورديات في لوحة تحكم واحدة.'),
+      challenge: text('Managing kitchen & interior projects alongside customer collections, suppliers, stock, and staff shifts across separate sheets delays visibility.', 'إدارة مشاريع المطابخ والديكور مع تحصيلات العملاء والموردين والمخازن وورديات الموظفين في ملفات متفرقة بيأخر الرؤية ومتابعة السيولة.'),
+      solution: text('One connected dashboard with role-based access, real-time EGP cashflow KPIs, CRM billing, procurement logs, and daily attendance tracking.', 'لوحة تحكم موحدة بصلاحيات واضحة ومؤشرات سيولة مالية فورية، وفواتير عملاء، وسجل مشتريات ومخازن، وتسجيل حضور يومي.'),
+      features: text(['Real-time cash & bank liquidity KPIs', 'CRM, invoicing, and customer collections', 'Procurement, suppliers, and inventory control', 'Daily shift check-in, quick notes & audit logs'], ['مؤشرات فورية للسيولة بالبنوك والخزن', 'إدارة العملاء CRM والفواتير والتحصيلات', 'الموردين والمقاولين وسجل المشتريات والمخازن', 'وردية عمل يومية ومفكرة ملاحظات وسجل عمليات']),
+      tags: ['PHP', 'ERP', 'CRM', 'Finance'], image: 'assets/companion-20261206t015215z/aeterna-live.webp', imageLabel: text('Aeterna ERP — live admin dashboard showing financial liquidity, active projects, shifts & tasks', 'Aeterna ERP — لوحة التحكم من الداخل وتظهر السيولة المالية والمشاريع والورديات والمهام'),
+      browserLabel: 'aeterna.great-site.net / dashboard', url: 'https://aeterna.great-site.net/dashboard.php', linkLabel: text('Open sign-in ↗', 'افتح صفحة الدخول ↗'),
+      gallery: [{ src: 'assets/companion-20261206t015215z/aeterna-live.webp', caption: text('Executive dashboard · financial liquidity, shifts, active projects & tasks', 'لوحة القيادة الرئيسية · السيولة المالية والورديات والمشاريع والمهام') }],
+      note: text('Captured from inside the live Aeterna ERP dashboard on 6 December 2026 using the admin demo overview.', 'لقطة حية من داخل لوحة تحكم نظام Aeterna بتاريخ ٦ ديسمبر ٢٠٢٦ بحساب العرض.')
     },
     {
-      id: 'wfm', category: 'automation', visual: 'wfm', number: '05', title: text('Enterprise WFM Toolkit', 'أدوات تخطيط القوى العاملة'),
-      sector: text('WORKFORCE INTELLIGENCE', 'تحليل وتخطيط القوى العاملة'), status: text('INTERNAL TOOLING', 'أدوات داخلية'),
-      summary: text('Capacity planning, staffing models, roster generation, and operational reporting shaped by enterprise experience.', 'تخطيط سعة ونماذج عمالة وتوليد جداول وتقارير مبنية على خبرة تشغيل المؤسسات.'),
-      description: text('A collection of operational tools and models for workforce sizing, scheduling, ticket reporting, and performance analysis. Local evidence includes sizing workbooks, schedule-generation scripts, and reporting interfaces.', 'مجموعة أدوات ونماذج لتحديد حجم العمالة والجداول وتقارير التذاكر وتحليل الأداء. الملفات الموجودة تشمل نماذج سعة وسكربتات توليد جداول وواجهات تقارير.'),
-      challenge: text('Operational decisions depend on consistent workload assumptions and timely, repeatable reporting.', 'قرارات التشغيل محتاجة افتراضات أحمال واضحة وتقارير ثابتة وسريعة قابلة للتكرار.'),
-      solution: text('Python and SQL workflows paired with practical Excel models and reporting interfaces to support planning and analysis.', 'دورات عمل Python وSQL مع نماذج Excel وواجهات تقارير بتدعم التخطيط والتحليل.'),
-      features: text(['Capacity and staffing models', 'Schedule-generation scripts', 'Operational and ticket reporting', 'Excel, Python, and SQL workflows'], ['نماذج سعة وحجم عمالة', 'سكربتات توليد جداول', 'تقارير تشغيل وتذاكر', 'دورات عمل Excel وPython وSQL']),
-      tags: ['Python', 'SQL Server', 'Excel', 'Forecasting'], preview: { title: 'From demand.\nTo decisions.', subtitle: 'WORKFORCE INTELLIGENCE', steps: ['Forecast', 'Plan', 'Optimize'], mark: '↗' },
-      note: text('Internal capability summary. Staffing, employee information, and enterprise data are intentionally not published.', 'ملخص إمكانيات أدوات داخلية. بيانات العمالة والموظفين والمؤسسة غير منشورة.')
-    },
-    {
-      id: 'sla', category: 'automation', visual: 'sla', number: '06', title: text('SLA Command Center', 'مركز متابعة الـSLA'),
-      sector: text('OPERATIONS & FOLLOW-UP', 'التشغيل والمتابعة'), status: text('LOCAL PROJECT', 'مشروع محلي'),
-      summary: text('A focused workspace for SLA follow-up, SQL monitoring, and Outlook synchronization tooling.', 'مساحة مركزة لمتابعة اتفاقيات الخدمة ومراقبة SQL وأدوات مزامنة Outlook.'),
-      description: text('A local operations project with PHP tracking interfaces, monitoring storage, and an Outlook auto-sync launcher. Designed around follow-up rather than scattered manual checking.', 'مشروع تشغيل محلي فيه واجهات متابعة PHP وتخزين للمراقبة ومشغل للمزامنة مع Outlook، بيركز على المتابعة بدل الفحص اليدوي المتفرق.'),
-      challenge: text('Repeatedly checking separate systems makes follow-up slower and makes context harder to maintain.', 'فحص أنظمة منفصلة بشكل متكرر بيبطأ المتابعة وبيشتت الصورة الكاملة.'),
-      solution: text('A dedicated tracking interface supported by local monitoring data and synchronization tooling.', 'واجهة متابعة مستقلة مدعومة ببيانات مراقبة محلية وأدوات مزامنة.'),
-      features: text(['SLA tracking interfaces', 'SQL monitoring workflow', 'Outlook synchronization tooling', 'Local application launch scripts'], ['واجهات متابعة SLA', 'دورة مراقبة SQL', 'أدوات مزامنة Outlook', 'مشغلات للتطبيق المحلي']),
-      tags: ['PHP', 'SQL', 'Outlook', 'Automation'], preview: { title: 'Less chasing.\nMore clarity.', subtitle: 'SLA / MONITORING / FOLLOW-UP', steps: ['Monitor', 'Sync', 'Follow up'], mark: '↗' },
-      note: text('Capability summary from the local project. Mail content, account settings, and ticket records are excluded.', 'ملخص إمكانيات من المشروع المحلي. محتوى البريد وإعدادات الحسابات وسجلات التذاكر مستبعدة.')
-    },
-    {
-      id: 'retail', category: 'products', visual: 'shehab', number: '07', title: text('Shehab CSO', 'Shehab CSO لإدارة الفروع'),
+      id: 'retail', category: 'products', visual: 'shehab', number: '04', title: text('Shehab CSO', 'Shehab CSO لإدارة الفروع'),
       sector: text('BRANCH & PEOPLE OPERATIONS', 'إدارة الفروع والموظفين'), status: text('LIVE BRANCH SYSTEM', 'نظام فرع شغّال'),
       summary: text('GPS attendance, shift grids, sales targets, handovers and customer follow-up in one branch workspace.', 'حضور بالـGPS وجداول ورديات ومستهدفات مبيعات وتسليم شفتات ومتابعة عملاء في مساحة واحدة للفرع.'),
       description: text('A PHP branch operations platform for a telecom branch in Mohandessin. GPS check-in and out inside a 100 m branch radius, a 09:15 late grace, monthly targets per service and per employee, deductions, a weekly shift grid, a handover ledger, customer follow-up, a soft-delete bin and an IP activity log, with three roles and device binding.', 'منصة PHP لإدارة تشغيل فرع اتصالات في المهندسين: حضور وانصراف بالـGPS داخل نطاق ١٠٠ متر، وسماح تأخير لحد ٩:١٥، ومستهدفات شهرية لكل خدمة ولكل موظف، وخصومات، وجدول ورديات أسبوعي، ودفتر تسليم شفتات، ومتابعة عملاء، وسلة محذوفات، وسجل نشاطات بالـIP، بثلاثة أدوار وربط للجهاز.'),
@@ -85,6 +52,41 @@
       browserLabel: 'shehabcso.great-site.net / targets', url: 'https://shehabcso.great-site.net/', linkLabel: text('Open sign-in ↗', 'افتح صفحة الدخول ↗'),
       gallery: [{ src: 'assets/companion-20261206t015215z/shehab-targets.webp', caption: text('Targets and sales by service · August 2026 team leaderboard', 'التارجت والمبيعات لكل خدمة · ترتيب الفريق لأغسطس ٢٠٢٦') }, { src: 'assets/companion-20261206t015215z/shehab-schedule.webp', caption: text('Weekly shift grid · AM 09:00 and PM 05:00 shifts, days off marked', 'جدول العمل الأسبوعي · شفتات AM 09:00 وPM 05:00 وأيام الإجازة') }, { src: 'assets/companion-20261206t015215z/shehab-users.webp', caption: text('Employee management · role, status and bound device', 'إدارة الموظفين · الدور والحالة والجهاز المرتبط') }, { src: 'assets/companion-20261206t015215z/shehab-logs.webp', caption: text('IP activity log · 17 September 2026, with a check-in outside the branch radius', 'سجل النشاطات · ١٧ سبتمبر ٢٠٢٦، وفيه حضور مسجل خارج نطاق الفرع') }],
       note: text('Screens from inside the live Shehab CSO system. The figures are from August–September 2026, not a live feed. Employee names are blurred; Mohamed Elsayed is the system owner.', 'لقطات من داخل نظام Shehab CSO الشغّال. الأرقام من أغسطس–سبتمبر ٢٠٢٦ وليست بيانات حية. أسماء الموظفين مغبشة، ومحمد السيد صاحب النظام.')
+    },
+    {
+      id: 'sigma', category: 'websites', visual: 'sigma', number: '05', title: text('Sigma Clinical Lab', 'معامل سيجما'),
+      sector: text('HEALTHCARE WEBSITE', 'موقع خدمات طبية'), status: text('LIVE WEBSITE', 'موقع متاح'),
+      summary: text('A clear digital front door for laboratory services, branch discovery, test information, and patient enquiries.', 'واجهة رقمية لخدمات المعمل والفروع ومعلومات التحاليل واستفسارات المرضى.'),
+      description: text('A bilingual laboratory website that brings test discovery, service information, branch navigation, and patient access into a single, responsive experience.', 'موقع معامل بلغتين بيجمع البحث في التحاليل ومعلومات الخدمات والفروع والوصول لخدمات المرضى في تجربة متجاوبة.'),
+      challenge: text('Patients need a straightforward way to find laboratory services and reach the right channel, especially on a phone.', 'المريض محتاج يوصل للخدمة والمعلومة وطريقة التواصل المناسبة بسهولة، خصوصاً من الموبايل.'),
+      solution: text('A structured service website with Arabic and English navigation, a searchable directory, home-visit information, and direct enquiry paths.', 'موقع خدمات منظم بتصفح عربي وإنجليزي ودليل قابل للبحث ومعلومات الزيارات المنزلية وطرق تواصل مباشرة.'),
+      features: text(['Arabic and English content', 'Test directory and service pages', 'Branch and home-visit navigation', 'Responsive public interface'], ['محتوى عربي وإنجليزي', 'دليل تحاليل وصفحات خدمات', 'تصفح الفروع والزيارات المنزلية', 'واجهة عامة متجاوبة']),
+      tags: ['PHP', 'JavaScript', 'Bilingual', 'Responsive'], image: 'assets/companion-20261206t015215z/sigma-live.webp', imageLabel: text('Sigma Clinical Lab — public homepage', 'معامل سيجما — الصفحة العامة'),
+      browserLabel: 'sigmaclinicallab.com', url: 'https://sigmaclinicallab.com/', linkLabel: text('Visit website ↗', 'افتح الموقع ↗'),
+      gallery: [{ src: 'assets/companion-20261206t015215z/sigma-live.webp', caption: text('Public laboratory website · homepage', 'الموقع العام للمعامل · الرئيسية') }],
+      note: text('Public homepage captured on 5 December 2026. No patient records are included.', 'لقطة للصفحة العامة بتاريخ ٥ ديسمبر ٢٠٢٦، من غير أي سجلات مرضى.')
+    },
+    {
+      id: 'wfm', category: 'automation', visual: 'wfm', number: '06', title: text('Enterprise WFM Toolkit', 'أدوات تخطيط القوى العاملة'),
+      sector: text('WORKFORCE INTELLIGENCE', 'تحليل وتخطيط القوى العاملة'), status: text('INTERNAL TOOLING', 'أدوات داخلية'),
+      summary: text('Capacity planning, staffing models, roster generation, and operational reporting shaped by enterprise experience.', 'تخطيط سعة ونماذج عمالة وتوليد جداول وتقارير مبنية على خبرة تشغيل المؤسسات.'),
+      description: text('A collection of operational tools and models for workforce sizing, scheduling, ticket reporting, and performance analysis. Local evidence includes sizing workbooks, schedule-generation scripts, and reporting interfaces.', 'مجموعة أدوات ونماذج لتحديد حجم العمالة والجداول وتقارير التذاكر وتحليل الأداء. الملفات الموجودة تشمل نماذج سعة وسكربتات توليد جداول وواجهات تقارير.'),
+      challenge: text('Operational decisions depend on consistent workload assumptions and timely, repeatable reporting.', 'قرارات التشغيل محتاجة افتراضات أحمال واضحة وتقارير ثابتة وسريعة قابلة للتكرار.'),
+      solution: text('Python and SQL workflows paired with practical Excel models and reporting interfaces to support planning and analysis.', 'دورات عمل Python وSQL مع نماذج Excel وواجهات تقارير بتدعم التخطيط والتحليل.'),
+      features: text(['Capacity and staffing models', 'Schedule-generation scripts', 'Operational and ticket reporting', 'Excel, Python, and SQL workflows'], ['نماذج سعة وحجم عمالة', 'سكربتات توليد جداول', 'تقارير تشغيل وتذاكر', 'دورات عمل Excel وPython وSQL']),
+      tags: ['Python', 'SQL Server', 'Excel', 'Forecasting'], preview: { title: 'From demand.\nTo decisions.', subtitle: 'WORKFORCE INTELLIGENCE', steps: ['Forecast', 'Plan', 'Optimize'], mark: '↗' },
+      note: text('Internal capability summary. Staffing, employee information, and enterprise data are intentionally not published.', 'ملخص إمكانيات أدوات داخلية. بيانات العمالة والموظفين والمؤسسة غير منشورة.')
+    },
+    {
+      id: 'sla', category: 'automation', visual: 'sla', number: '07', title: text('SLA Command Center', 'مركز متابعة الـSLA'),
+      sector: text('OPERATIONS & FOLLOW-UP', 'التشغيل والمتابعة'), status: text('LOCAL PROJECT', 'مشروع محلي'),
+      summary: text('A focused workspace for SLA follow-up, SQL monitoring, and Outlook synchronization tooling.', 'مساحة مركزة لمتابعة اتفاقيات الخدمة ومراقبة SQL وأدوات مزامنة Outlook.'),
+      description: text('A local operations project with PHP tracking interfaces, monitoring storage, and an Outlook auto-sync launcher. Designed around follow-up rather than scattered manual checking.', 'مشروع تشغيل محلي فيه واجهات متابعة PHP وتخزين للمراقبة ومشغل للمزامنة مع Outlook، بيركز على المتابعة بدل الفحص اليدوي المتفرق.'),
+      challenge: text('Repeatedly checking separate systems makes follow-up slower and makes context harder to maintain.', 'فحص أنظمة منفصلة بشكل متكرر بيبطأ المتابعة وبيشتت الصورة الكاملة.'),
+      solution: text('A dedicated tracking interface supported by local monitoring data and synchronization tooling.', 'واجهة متابعة مستقلة مدعومة ببيانات مراقبة محلية وأدوات مزامنة.'),
+      features: text(['SLA tracking interfaces', 'SQL monitoring workflow', 'Outlook synchronization tooling', 'Local application launch scripts'], ['واجهات متابعة SLA', 'دورة مراقبة SQL', 'أدوات مزامنة Outlook', 'مشغلات للتطبيق المحلي']),
+      tags: ['PHP', 'SQL', 'Outlook', 'Automation'], preview: { title: 'Less chasing.\nMore clarity.', subtitle: 'SLA / MONITORING / FOLLOW-UP', steps: ['Monitor', 'Sync', 'Follow up'], mark: '↗' },
+      note: text('Capability summary from the local project. Mail content, account settings, and ticket records are excluded.', 'ملخص إمكانيات من المشروع المحلي. محتوى البريد وإعدادات الحسابات وسجلات التذاكر مستبعدة.')
     },
     {
       id: 'avaya', category: 'automation', visual: 'sla', number: '08', title: text('Avaya & ECH Automation', 'أتمتة Avaya وECH'),
@@ -175,20 +177,20 @@
   ],
   "aeterna": [
     [
-      "Separate responsibilities clearly",
-      "فصل المسؤوليات بوضوح"
+      "Unify finance, CRM & ops",
+      "توحيد المالية والعملاء والتشغيل"
     ],
     [
-      "Organize legal work into focused modules and keep client access distinct from administration.",
-      "تنظيم الشغل القانوني في وحدات واضحة وفصل دخول العملاء عن الإدارة."
+      "Connect executive cashflow KPIs, customer billing, suppliers, inventory, and shift attendance in one interface.",
+      "ربط مؤشرات السيولة المالية وفواتير العملاء والموردين والمخازن وحضور الورديات في واجهة واحدة."
     ],
     [
-      "A modular legal operations project",
-      "مشروع وحدات لإدارة العمل القانوني"
+      "A live PHP ERP & CRM platform",
+      "منصة ERP وCRM حية مبنية بـ PHP"
     ],
     [
-      "Local source files show case, document, task, and client-portal capabilities. This is a source-based overview.",
-      "الملفات المحلية بتوضح إمكانيات القضايا والمستندات والمهام وبوابة العملاء. العرض مبني على مراجعة الكود."
+      "Includes live liquidity tracking, CRM invoicing, project management, procurement logs, and daily shift controls.",
+      "تضم متابعة السيولة الفورية وفواتير العملاء وإدارة المشاريع والمشتريات وضوابط الورديات اليومية."
     ]
   ],
   "wfm": [
