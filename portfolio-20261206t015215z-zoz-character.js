@@ -4,11 +4,13 @@
   const root = document.documentElement;
   const VOICE_CONFIG = Object.assign(
     {
-      characterName: 'Zoz',
-      characterNameAr: 'زوز',
+      characterName: 'Mohamed Elsayed',
+      characterNameAr: 'محمد السيد',
       forceArabicAudio: true,
       allowEnglishAudio: false,
-      autoplayDefault: true
+      autoplayDefault: true,
+      showCaption: false,
+      playbackRate: 1.16
     },
     window.ZOZ_VOICE_CONFIG || {}
   );
@@ -125,9 +127,10 @@
   let introFollowTimer = null;
 
   /* Character motion & scene state */
-  const RUN = { src: 'zoz-run-11.webp?v=20261208a', frames: 11, fw: 132, fh: 262, stride: 61.6, cycle: 0.458, idle: 8 };
+  const RUN = { src: 'zoz-run-11.webp?v=20261208b', frames: 11, fw: 132, fh: 262, stride: 61.6, cycle: 0.458, idle: 8 };
   const runSpeed = RUN.stride / RUN.cycle;
   const sheet = new Image();
+  sheet.decoding = 'async';
   let sheetReady = false;
   sheet.addEventListener('load', () => {
     sheetReady = true;
@@ -232,7 +235,7 @@
   function updateUnmutePill() {
     const shouldShow = active && voice && autoplayBlocked && Boolean(pendingVoiceId);
     unmutePill.hidden = !shouldShow;
-    unmutePill.textContent = choose('Hear Zoz (AR) 🔊', 'اسمع زوز 🔊');
+    unmutePill.textContent = choose('Hear Mohamed (AR) 🔊', 'اسمع محمد 🔊');
     if (active) syncBubbleGeometry();
   }
 
@@ -288,6 +291,8 @@
       audio.currentTime = 0;
     } catch (e) {}
     audio.src = url;
+    audio.playbackRate = clamp(Number(VOICE_CONFIG.playbackRate) || 1.16, 0.8, 1.8);
+    if ('preservesPitch' in audio) audio.preservesPitch = true;
     const p = audio.play();
     if (p && typeof p.then === 'function') {
       p.then(() => {
@@ -321,30 +326,32 @@
     const noteEl = invite.querySelector('.companion-invite-note');
     if (noteEl) {
       noteEl.textContent = choose(
-        'Zoz — Mohamed’s pocket guide (Egyptian Arabic voice)',
-        'زوز… نسخة الجيب الفكاهية من صاحب الموقع.'
+        'Mohamed Elsayed — pocket edition (Egyptian Arabic voice)',
+        'محمد السيد… نسخة الجيب الفكاهية من صاحب الموقع.'
       );
     }
-    start.querySelector('span').textContent = choose('Meet Zoz', 'قابل زوز');
-    listen.lastElementChild.textContent = choose('Replay Zoz intro', 'اسمع ترحيب زوز');
+    start.querySelector('span').textContent = choose('Meet Mohamed', 'قابل محمد');
+    listen.lastElementChild.textContent = choose('Hear voice tour', 'اسمع صوت محمد');
     start.setAttribute('aria-expanded', String(active));
     start.setAttribute('aria-controls', world.id);
     invite.classList.toggle('has-active-companion', active);
-    world.setAttribute('aria-label', choose('Zoz, interactive portfolio guide', 'زوز، الدليل التفاعلي للموقع'));
-    person.setAttribute('aria-label', choose('Zoz. Tap for an Egyptian quip.', 'زوز. اضغط عليه لإفيه مصري.'));
-    sound.setAttribute('aria-label', voice ? choose('Mute Zoz voice', 'اكتم صوت زوز') : choose('Unmute Zoz voice', 'شغّل صوت زوز'));
+    world.dataset.captions = VOICE_CONFIG.showCaption === false ? 'off' : 'on';
+    world.setAttribute('aria-label', choose('Mohamed Elsayed, interactive portfolio guide', 'محمد السيد، الدليل التفاعلي للموقع'));
+    person.setAttribute('aria-label', choose('Mohamed Elsayed. Tap for a quick reaction.', 'محمد السيد. اضغط للتفاعل.'));
+    sound.setAttribute('aria-label', voice ? choose('Mute character voice', 'اكتم صوت محمد') : choose('Unmute character voice', 'شغّل صوت محمد'));
     sound.setAttribute('aria-pressed', String(voice));
     sound.classList.toggle('is-on', voice);
-    pause.setAttribute('aria-label', paused ? choose('Resume Zoz motion', 'شغّل حركة زوز') : choose('Pause Zoz in place', 'ثبّت زوز مكانه'));
+    pause.setAttribute('aria-label', paused ? choose('Resume motion', 'شغّل الحركة') : choose('Pause in place', 'ثبّت مكانه'));
     pause.setAttribute('aria-pressed', String(paused));
     pause.textContent = paused ? '▶' : 'Ⅱ';
-    closeButton.setAttribute('aria-label', choose('Hide Zoz', 'اخفي زوز'));
-    reopen.textContent = choose('Bring Zoz back ✳', 'رجّع زوز ✳');
-    star.setAttribute('aria-label', choose('Wake Zoz up', 'صحّي زوز'));
-    fallback.alt = choose('Zoz, interactive portfolio companion', 'زوز، مرافق الموقع التفاعلي');
+    closeButton.setAttribute('aria-label', choose('Hide character', 'اخفي الشخصية'));
+    reopen.textContent = choose('Bring companion back ✳', 'رجّع الشخصية ✳');
+    star.setAttribute('aria-label', choose('Wake companion', 'صحّي الشخصية'));
+    fallback.alt = choose('Mohamed Elsayed, interactive portfolio companion', 'محمد السيد، مرافق الموقع التفاعلي');
+    fallback.decoding = 'async';
     updateUnmutePill();
 
-    if (!caption.hidden && lines[currentLine]) {
+    if (VOICE_CONFIG.showCaption !== false && !caption.hidden && lines[currentLine]) {
       const line = lines[currentLine];
       speech.textContent = line[root.lang === 'ar' ? 'ar' : 'en'];
       action.textContent = actionLabelFor(line.action);
@@ -796,7 +803,7 @@
   async function ensurePuppet() {
     if (puppet) return puppet;
     if (!puppetLoading) {
-      puppetLoading = import('./assets/companion-20261206t015215z/puppet.js?v=20261208a')
+      puppetLoading = import('./assets/companion-20261206t015215z/puppet.js?v=20261208b')
         .then((mod) => mod.createPuppet(canvas))
         .then((rig) => {
           puppet = rig;
@@ -824,7 +831,9 @@
     const cooldown = options.isSectionChange ? 1200 : 7500;
     if (!requested && now() - lastQuip < cooldown) return false;
 
-    lastQuip = now();
+    if (VOICE_CONFIG.showCaption !== false || line.audioReady === true) {
+      lastQuip = now();
+    }
     currentLine = id;
     pose = options.pose || line.pose || 'hello';
     world.dataset.pose = pose;
@@ -834,12 +843,14 @@
     stopAudio();
 
     const text = line[root.lang === 'ar' ? 'ar' : 'en'];
-    speech.textContent = text;
-    caption.hidden = false;
-    said.textContent = text;
-    said.hidden = true; /* floating comic bubble handles speech cleanly without double text */
+    const showBubble = VOICE_CONFIG.showCaption !== false;
+    world.dataset.captions = showBubble ? 'on' : 'off';
+    speech.textContent = showBubble ? text : '';
+    caption.hidden = !showBubble;
+    said.textContent = '';
+    said.hidden = true;
 
-    if (line.action) {
+    if (showBubble && line.action) {
       action.hidden = false;
       action.textContent = actionLabelFor(line.action);
     } else {
@@ -1613,6 +1624,8 @@
       voice,
       allowEnglishAudio: VOICE_CONFIG.allowEnglishAudio,
       forceArabicAudio: VOICE_CONFIG.forceArabicAudio,
+      showCaption: VOICE_CONFIG.showCaption !== false,
+      playbackRate: Number(VOICE_CONFIG.playbackRate || 1.16),
       mode,
       phase,
       line: currentLine,

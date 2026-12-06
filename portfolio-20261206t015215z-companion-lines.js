@@ -1,10 +1,14 @@
 window.ZOZ_VOICE_CONFIG = {
-  characterName: 'Zoz',
-  characterNameAr: 'زوز',
-  /* Egyptian Arabic voice is active; English TTS/audio is temporarily paused */
+  characterName: 'Mohamed Elsayed',
+  characterNameAr: 'محمد السيد',
+  /* Egyptian Arabic audio active; English TTS paused */
   forceArabicAudio: true,
   allowEnglishAudio: false,
-  autoplayDefault: true
+  autoplayDefault: true,
+  /* Keep floating speech bubble hidden right now */
+  showCaption: false,
+  /* Brisk, youthful speech pacing */
+  playbackRate: 1.16
 };
 
 window.COMPANION_LINES = [
@@ -12,17 +16,18 @@ window.COMPANION_LINES = [
     id: 'hello',
     scene: 'hero_arrive',
     pose: 'hello',
-    audioReady: true,
-    ar: 'أهلاً! أنا زوز، هلفّك في الشغل كله.',
-    en: "Hey! I'm Zoz, Mohamed's pocket edition — let me show you around!"
+    /* Disabled until re-recorded saying "محمد السيد" in a faster youthful Egyptian tone */
+    audioReady: false,
+    ar: 'يا هلا! أنا محمد السيد، هلفّك في الشغل الحقيقي على السريع!',
+    en: "Hey! I'm Mohamed Elsayed — let me give you a quick tour of the real work!"
   },
   {
     id: 'intro_quip',
     scene: 'hero_peek',
     pose: 'cheeky',
     audioReady: false,
-    ar: 'خرجتلك من ورا الصورة عشان محمد الكبير بيتكسف يمدح في نفسه… القلش والتسويق عليّا!',
-    en: 'Snuck out from behind the portrait — Big Mohamed is too modest to brag, so I handle the comedy!'
+    ar: 'نطّيتلك من ورا الصورة عشان ما تتوهش… كل سيستم هنا اتبنى على مشكلة حقيقية في الشغل!',
+    en: 'Popped out from behind the portrait so you do not miss a thing — every tool here solves a real ops problem!'
   },
   {
     id: 'project',
@@ -39,8 +44,8 @@ window.COMPANION_LINES = [
     pose: 'sit',
     audioReady: false,
     action: 'next',
-    ar: 'كل سيستم من دول بدأ بـ«ده تعديل بسيط يا هندسة»… وقلب مشروع كامل متسلم شغال!',
-    en: 'Every system here started as “just a tiny tweak”… and became full-blown production machinery!'
+    ar: 'كل سيستم من دول بدأ بـ«دي حاجة بسيطة ع الماشي»… وقلب مشروع كامل شغال في الشارع!',
+    en: 'Every project here started as "just a quick tweak"… and turned into full-scale production machinery!'
   },
   {
     id: 'workflow_quip',
@@ -48,8 +53,8 @@ window.COMPANION_LINES = [
     pose: 'point',
     audioReady: false,
     action: 'next',
-    ar: 'شيت الإكسيل كان بياخد ٤ ساعات… عملناله سكريبت بايثون بقى يخلص قبل ما القهوة تبرد!',
-    en: 'That 4-hour Excel marathon? Automated with Python & SQL before your coffee even cools.'
+    ar: 'شيت الإكسيل اللي كان بياكل نص اليوم؟ شيلناه بـ بايثون وSQL بقى يخلص في ثواني!',
+    en: 'That half-day spreadsheet grind? Replaced by Python & SQL pipelines that wrap up in seconds.'
   },
   {
     id: 'idle',
@@ -58,15 +63,15 @@ window.COMPANION_LINES = [
     audioReady: true,
     action: 'next',
     ar: 'تسع سنين شغل… من الكاشير للتحليل.',
-    en: 'Nine years on the clock — from the shop floor straight to operations analytics.'
+    en: 'Nine years on the clock — from storefront ops straight to analytics & automation.'
   },
   {
     id: 'journey_quip',
     scene: 'journey_laugh',
     pose: 'cheeky',
     audioReady: false,
-    ar: 'يعني عارف وجع اليوزر في الصيدلية والمحل قبل ما يفتح تيكيت الدعم أصلاً!',
-    en: 'That means he knows storefront ops pain before the user even files a ticket!'
+    ar: 'يعني عارف وجع اليوزر في المحل والورديات قبل ما يفتح تيكيت الدعم أصلاً!',
+    en: 'Which means solving frontline friction comes naturally before a support ticket is ever filed!'
   },
   {
     id: 'rest',
@@ -75,7 +80,7 @@ window.COMPANION_LINES = [
     audioReady: true,
     action: 'next',
     ar: 'ولسه بتعلم. الشهادات دي أصلية، افتحها.',
-    en: 'Still leveling up! These certificates are legit — open one and inspect.'
+    en: 'Still leveling up! These certificates are verified — open any of them.'
   },
   {
     id: 'poke',
@@ -84,79 +89,79 @@ window.COMPANION_LINES = [
     audioReady: true,
     action: 'next',
     ar: 'لو عندك مشكلة محيّراك، كلمني.',
-    en: 'Got an ops puzzle slowing you down? Talk to us!'
+    en: 'Got an ops bottleneck slowing things down? Reach out!'
   },
   {
     id: 'poke_fun',
     scene: 'poke_laugh',
     pose: 'cheeky',
     audioReady: false,
-    ar: 'بشويش يا هندسة! الكليك ده بتكلفة فنجان قهوة سادة… عاوزني أشتغل ولا أنكت؟',
-    en: 'Easy on the clicks, chief! Keep tapping and I start billing in espresso shots.'
+    ar: 'بالراحة يا معلم! دوس كمان وهبدأ أحسبها بالكوبونات والقهوة!',
+    en: 'Easy on the taps, boss! One more click and I start invoicing in espressos.'
   },
   {
     id: 'poke_dizzy',
     scene: 'poke_spin',
     pose: 'slip',
     audioReady: false,
-    ar: 'خلاص بقى دوّختني! أنا كائن ثنائي الأبعاد بس عندي كرامة وتوازن برضه!',
-    en: 'Whoa, dizzy! I may be 2D, but I still have dignity and inner-ear balance!'
+    ar: 'كفاية دوّختني! خلينا نكمل جولة المشاريع تحت أحسن!',
+    en: 'Whoa, dizzy! Let us head down to check out the rest of the builds!'
   },
   {
     id: 'scroll_fast',
     scene: 'scroll_sprint',
     pose: 'slip',
     audioReady: false,
-    ar: 'على مهلك يا باشا! أنا لسه ما سخّنتش… رجلي دي مش أوبر!',
-    en: "Whoa, slow down! My tiny legs didn't sign up for an express sprint!"
+    ar: 'على مهلك يا باشا! أنا بجري وراك بالعافية!',
+    en: 'Slow down, turbo! Trying to sprint right behind you here!'
   },
   {
     id: 'idle_coffee',
     scene: 'idle_break',
     pose: 'rest',
     audioReady: false,
-    ar: 'بتتفرج وساكت كده… ده إعجاب صامت ولا مستني القهوة تفوقك؟',
-    en: 'Quietly scanning the screen… silent admiration or waiting for coffee to kick in?'
+    ar: 'لو محتاج تلخص السيستم ده لمشروعك، اضغط على زرار التواصل تحت وهنظبطه!',
+    en: 'Thinking of how this fits your workflow? Hit contact below and let us build it.'
   },
   {
     id: 'theme_paper',
     scene: 'theme_switch',
     pose: 'hello',
     audioReady: false,
-    ar: 'أوه، الوضع الفاتح! الشمس طلعت في الصفحة… خلّي النظارة جنبك!',
-    en: 'Paper mode activated! Bright daylight energy — sunglasses optional.'
+    ar: 'المود الفاتح رايق جداً في النهار… كمل فرجة!',
+    en: 'Paper mode unlocked — super crisp in daylight!'
   },
   {
     id: 'theme_blueprint',
     scene: 'theme_switch',
     pose: 'point',
     audioReady: false,
-    ar: 'وضع البلوبرينت! كده بقى شكلنا هندسة رسمي وشغل مساطر ومقاسات.',
-    en: 'Blueprint mode! Instant certified-engineering mood unlocked.'
+    ar: 'وضع البلوبرينت! كده بقينا شغالين هندسة على أصوله.',
+    en: 'Blueprint mode! Proper engineering schematics mood.'
   },
   {
     id: 'theme_carbon',
     scene: 'theme_switch',
     pose: 'cheeky',
     audioReady: false,
-    ar: 'كربون غامق… الزي الرسمي للسهر وتصليح الباجز الساعة ٣ الفجر.',
-    en: 'Carbon dark — the official 3 AM bug-squashing uniform.'
+    ar: 'الكربون الغامق… وضع السهر والشغل الثقيل.',
+    en: 'Carbon dark — built for deep focus.'
   },
   {
     id: 'empty',
     scene: 'search_empty',
     pose: 'cheeky',
     audioReady: false,
-    ar: 'دوّرنا في كل الداتا والريبوز… مش لاقيين! بس عادي، نقدر نبنيهالك من الصفر.',
-    en: 'Searched every table and repo — zero hits! Good news: we build custom tools from scratch.'
+    ar: 'مش موجود في الجاهز؟ عادي، بنبني المطلوب من الصفر حسب شغلك!',
+    en: 'Not in the list? Good thing everything here is custom-engineered from scratch.'
   },
   {
     id: 'copy',
     scene: 'contact_copy',
     pose: 'hello',
     audioReady: false,
-    ar: 'اتنسخ يا معلم! ابعت الرسالة قبل ما ميتينج جديد يخطفه!',
-    en: 'Copied! Send that message before another meeting hijacks his calendar.'
+    ar: 'الإيميل اتنسخ يا بطل! ابعت رسالتك وهرد عليك على طول.',
+    en: 'Email copied! Drop a note anytime.'
   },
   {
     id: 'contact_orb',
@@ -164,7 +169,7 @@ window.COMPANION_LINES = [
     pose: 'point',
     audioReady: false,
     action: 'contact',
-    ar: 'لو عندك شغل متكعبل أو داتا مش راضية تتظبط، الكورة المنورة دي بتوصل لمحمد عدل!',
-    en: 'Got tangled ops or messy spreadsheets? That glowing orb connects straight to Mohamed!'
+    ar: 'لو عندك شغل متكعبل أو داتا مش راضية تتظبط، الكورة المنورة دي بتوصلك بمحمد السيد عدل!',
+    en: 'Got tangled workflows or messy data? That glowing orb connects straight to Mohamed Elsayed!'
   }
 ];

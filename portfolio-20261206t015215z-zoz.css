@@ -95,7 +95,9 @@ h1 span {
   background: none !important;
 }
 
-.pocket-companion[hidden] {
+.pocket-companion[hidden],
+.pocket-companion[data-captions='off'] .companion-caption,
+.pocket-companion[data-captions='off'] .companion-said {
   display: none !important;
 }
 

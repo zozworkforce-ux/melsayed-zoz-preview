@@ -72,7 +72,7 @@
     const detailLabel = choose('View project: ', 'افتح المشروع: ') + text(project.title);
     let content = '<span class="project-status">' + escape(text(project.status)) + '</span>';
     if (project.image) {
-      content += '<span class="browser-bar" aria-hidden="true">' + escape(project.browserLabel) + '</span><img class="project-image" src="' + escape(project.image) + '" alt="' + escape(text(project.imageLabel)) + '" width="1440" height="1000" loading="lazy">';
+      content += '<span class="browser-bar" aria-hidden="true">' + escape(project.browserLabel) + '</span><img class="project-image" src="' + escape(project.image) + '" alt="' + escape(text(project.imageLabel)) + '" width="1440" height="1000" loading="eager" decoding="async">';
     } else {
       content += '<span class="preview-watermark" aria-hidden="true">' + escape(project.preview.mark) + '</span><span class="capability-preview" aria-hidden="true"><span class="preview-meta">' + escape(project.preview.subtitle) + '</span><span class="preview-big ' + (project.id === 'aeterna' ? 'legal-wordmark' : '') + '">' + lineBreaks(project.preview.title) + '</span><span class="preview-steps">' + tags(project.preview.steps) + '</span></span><span class="capability-label">' + choose('CAPABILITY OVERVIEW / NOT A SCREENSHOT', 'ملخص إمكانيات / ليس لقطة شاشة') + '</span>';
     }
@@ -137,7 +137,7 @@
   function galleryMarkup(project) {
     if (!project.gallery?.length) return '';
     const first = project.gallery[0];
-    return '<div class="dialog-gallery"><img id="gallery-image" src="' + first.src + '" alt="' + escape(text(first.caption)) + '"><div class="gallery-controls"><span class="gallery-caption" id="gallery-caption">' + escape(text(first.caption)) + '</span><div><button type="button" id="gallery-previous" aria-label="' + choose('Previous screenshot', 'الصورة السابقة') + '"' + (project.gallery.length === 1 ? ' disabled' : '') + '>←</button><span id="gallery-count" class="mono">1 / ' + project.gallery.length + '</span><button type="button" id="gallery-next" aria-label="' + choose('Next screenshot', 'الصورة التالية') + '"' + (project.gallery.length === 1 ? ' disabled' : '') + '>→</button></div></div></div>';
+    return '<div class="dialog-gallery"><img id="gallery-image" decoding="async" src="' + first.src + '" alt="' + escape(text(first.caption)) + '"><div class="gallery-controls"><span class="gallery-caption" id="gallery-caption">' + escape(text(first.caption)) + '</span><div><button type="button" id="gallery-previous" aria-label="' + choose('Previous screenshot', 'الصورة السابقة') + '"' + (project.gallery.length === 1 ? ' disabled' : '') + '>←</button><span id="gallery-count" class="mono">1 / ' + project.gallery.length + '</span><button type="button" id="gallery-next" aria-label="' + choose('Next screenshot', 'الصورة التالية') + '"' + (project.gallery.length === 1 ? ' disabled' : '') + '>→</button></div></div></div>';
   }
 
   function storyMarkup(project) {
@@ -165,7 +165,7 @@
     const certificate = data.certificates.find(item => item.id === id);
     if (!certificate) return;
     currentProject = null;
-    $('#dialog-content').innerHTML = '<div class="dialog-inner"><h2 id="dialog-title">' + escape(text(certificate.title)) + '</h2><p class="dialog-description">' + escape(certificate.provider) + ' · ' + escape(text(certificate.date)) + '</p><img class="full-certificate" src="' + certificate.image + '" alt="' + escape(text(certificate.title) + ' — ' + certificate.provider) + '"><div class="dialog-foot"><a class="button button-accent" href="' + certificate.pdf + '" target="_blank" rel="noopener">' + choose('Open original PDF ↗', 'افتح ملف PDF الأصلي ↗') + '</a></div><p class="dialog-note">' + choose('A course completion certificate from the original local document.', 'شهادة إتمام تدريب من المستند الأصلي الموجود محلياً.') + '</p></div>';
+    $('#dialog-content').innerHTML = '<div class="dialog-inner"><h2 id="dialog-title">' + escape(text(certificate.title)) + '</h2><p class="dialog-description">' + escape(certificate.provider) + ' · ' + escape(text(certificate.date)) + '</p><img class="full-certificate" decoding="async" src="' + certificate.image + '" alt="' + escape(text(certificate.title) + ' — ' + certificate.provider) + '"><div class="dialog-foot"><a class="button button-accent" href="' + certificate.pdf + '" target="_blank" rel="noopener">' + choose('Open original PDF ↗', 'افتح ملف PDF الأصلي ↗') + '</a></div><p class="dialog-note">' + choose('A course completion certificate from the original local document.', 'شهادة إتمام تدريب من المستند الأصلي الموجود محلياً.') + '</p></div>';
     openDialog(choose('LEARNING / CERTIFICATE', 'التعلم / شهادة تدريب'));
   }
 
